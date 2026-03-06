@@ -1,0 +1,79 @@
+{
+    "name": "dock",
+    "layer": "bottom",
+    "position": "bottom",
+    "height": 64,
+    "spacing": 0,
+    "margin-bottom": 4,
+    "margin-left": 4,
+    "margin-right": 4,
+    "exclusive": true,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+    "reload_style_on_change": true,
+
+    "modules-center": [
+        "custom/firefox",
+        "custom/kitty",
+        "custom/files",
+        "custom/code",
+        "custom/spotify",
+        "custom/dock-sep",
+        "custom/btop",
+        "custom/settings",
+        "custom/pavucontrol"
+    ],
+
+    "custom/firefox": {
+        "format": "󰈹",
+        "tooltip-format": "Firefox",
+        "on-click": "firefox"
+    },
+
+    "custom/kitty": {
+        "format": "",
+        "tooltip-format": "Terminal",
+        "on-click": "kitty"
+    },
+
+    "custom/files": {
+        "format": "󰉋",
+        "tooltip-format": "Files",
+        "on-click": "dolphin"
+    },
+
+    "custom/code": {
+        "format": "󰨞",
+        "tooltip-format": "VS Code",
+        "on-click": "code"
+    },
+
+    "custom/spotify": {
+        "format": "",
+        "tooltip-format": "Music",
+        "on-click": "spotify-launcher || flatpak run com.spotify.Client || firefox --new-window https://open.spotify.com"
+    },
+
+    "custom/dock-sep": {
+        "format": "",
+        "tooltip": false
+    },
+
+    "custom/btop": {
+        "format": "",
+        "tooltip-format": "System Monitor",
+        "on-click": "kitty -e btop"
+    },
+
+    "custom/settings": {
+        "format": "",
+        "tooltip-format": "Appearance",
+        "on-click": "nwg-look"
+    },
+
+    "custom/pavucontrol": {
+        "format": "󰓃",
+        "tooltip-format": "Audio Settings",
+        "on-click": "pavucontrol"
+    }
+}
